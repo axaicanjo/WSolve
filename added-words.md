@@ -26,3 +26,4 @@ automatically whenever it adds words. Words are never removed.
 | 6 Dec 2026 | CORPS | 2,411 |
 | 8 Dec 2026 | PANDA | 2,412 |
 | 9 Dec 2026 | CAMPY, EXUDE | 2,414 |
+| 10 Dec 2026 | SPLAY | 2,415 |
