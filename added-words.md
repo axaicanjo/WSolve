@@ -29,3 +29,4 @@ automatically whenever it adds words. Words are never removed.
 | 10 Dec 2026 | SPLAY | 2,415 |
 | 12 Dec 2026 | PEPPY | 2,416 |
 | 14 Dec 2026 | CUBBY | 2,417 |
+| 18 Dec 2026 | ASPEN | 2,418 |
