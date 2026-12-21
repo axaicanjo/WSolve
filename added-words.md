@@ -31,3 +31,4 @@ automatically whenever it adds words. Words are never removed.
 | 14 Dec 2026 | CUBBY | 2,417 |
 | 18 Dec 2026 | ASPEN | 2,418 |
 | 19 Dec 2026 | ROSIN | 2,419 |
+| 21 Dec 2026 | ADDER | 2,420 |
